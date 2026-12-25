@@ -13,7 +13,7 @@
       --card: #faf8f5;
       --ink: #22252a;
       --muted: #656b73;
-      --accent: #9e2a2b; /* Rojo navideño sobrio */
+      --accent: #9e2a2b;
       --gold: #c9a25b;
       --border: rgba(34, 37, 42, 0.08);
     }
@@ -26,7 +26,7 @@
 
     body {
       min-height: 100vh;
-      min-height: 100dvh; /* Ajuste exacto en celulares */
+      min-height: 100dvh;
       display: grid;
       place-items: center;
       background: radial-gradient(circle at top, #1b242e 0%, var(--bg) 70%);
@@ -36,7 +36,6 @@
       overflow-x: hidden;
     }
 
-    /* Nieve sutil */
     #snow {
       position: fixed;
       inset: 0;
@@ -51,7 +50,6 @@
       max-width: 480px;
     }
 
-    /* Estado inicial: Sobre/Portada */
     .cover {
       background: var(--card);
       border-radius: 20px;
@@ -114,7 +112,6 @@
       transform: translateY(-2px);
     }
 
-    /* Estado abierto: La carta */
     .letter {
       background: var(--card);
       border-radius: 20px;
@@ -136,7 +133,7 @@
 
     .art-frame {
       width: 100%;
-      aspect-ratio: 1 / 1; /* Cuadrado exacto 1:1 */
+      aspect-ratio: 1 / 1;
       border-radius: 14px;
       overflow: hidden;
       background: #ece8e1;
@@ -233,7 +230,6 @@
   <canvas id="snow"></canvas>
 
   <main class="wrapper">
-    <!-- PORTADA -->
     <section class="cover" id="cover">
       <div class="tag">25 de diciembre</div>
       <h1>Tengo algo<br>para ti</h1>
@@ -241,7 +237,6 @@
       <button class="btn-open" id="openBtn">Abrir carta</button>
     </section>
 
-    <!-- CARTA ABIERTA -->
     <article class="letter" id="letter">
       <div class="art-frame">
         <!-- REEMPLAZA "navidad.png" por el nombre de tu archivo -->
@@ -256,7 +251,10 @@
           Quería regalarte algo diferente este año, algo que pudiera quedarse guardado en un lugar especial y que pudieras abrir cada vez que quieras.
         </p>
         <p>
-          Gracias por estar presente, por los momentos bonitos y por todo lo que significas para mí. Plasmé el mejor momento para mí. Espero que este dibujo te saque una sonrisa hoy.
+          Gracias por haber compartido tantos buenos momentos conmigo. En el dibujo intenté plasmar la última vez que comimos donde nos gusta comer ramen, para mí significó muchísimo, tanto que desde ese punto algo cambió en mí. Tú eres el gatito negro y yo el blanco, aunque pareciera lo contrario, pero no jeje. Espero que te saque una sonrisa hoy 😊.
+        </p>
+        <p>
+          Solo quería darte las gracias por eso y recordarte que siempre voy a estar, en las buenas y en las malas. Quiero darte paz y que sigamos creciendo juntos.
         </p>
         <p>
           Te deseo una Navidad tranquila, llena de luz, paz y muchas cosas buenas.
@@ -286,7 +284,6 @@
       }, 450);
     });
 
-    // Animación minimalista de nieve
     const canvas = document.getElementById('snow');
     const ctx = canvas.getContext('2d');
     let width, height, flakes;
